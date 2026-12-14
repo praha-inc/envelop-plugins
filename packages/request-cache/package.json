@@ -49,7 +49,7 @@
   },
   "devDependencies": {
     "@envelop/core": "6.0.2",
-    "@envelop/testing": "11.0.1",
+    "@envelop/testing": "11.0.2",
     "@graphql-tools/schema": "11.0.10",
     "@rslib/core": "1.1.1",
     "@types/node": "26.6.11",
