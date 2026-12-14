@@ -216,11 +216,11 @@ importers:
   packages/request-cache:
     devDependencies:
       '@envelop/core':
-        specifier: 6.0.1
-        version: 6.0.1
+        specifier: 6.0.2
+        version: 6.0.2
       '@envelop/testing':
         specifier: 11.0.1
-        version: 11.0.1(@envelop/core@6.0.1)(@envelop/types@6.0.2)(graphql@17.1.0)
+        version: 11.0.1(@envelop/core@6.0.2)(@envelop/types@6.0.2)(graphql@17.1.0)
       '@graphql-tools/schema':
         specifier: 11.0.10
         version: 11.0.10(graphql@17.1.0)
@@ -338,8 +338,8 @@ packages:
   '@emnapi/wasi-threads@2.2.0':
     resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
-  '@envelop/core@6.0.1':
-    resolution: {integrity: sha512-wFH1atHzCeK+iFOpWOdbpybDh9SIujMsLMDxH4WvVGa/SIMZ4ktLxH4/7Zqr9d4pT7O1r6eDQd3j981OfusZtQ==}
+  '@envelop/core@6.0.2':
+    resolution: {integrity: sha512-ij63axb9Pq+fpdXWA2JFiV8Kg/GV2oJfbCgv73M+Rih1pdhQBr/fA9ixPpdRuTYqdsTIW1bvRiVQS140Hvz8DA==}
     engines: {node: '>=22.15.0'}
 
   '@envelop/instrumentation@2.0.1':
@@ -2190,7 +2190,7 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@envelop/core@6.0.1':
+  '@envelop/core@6.0.2':
     dependencies:
       '@envelop/instrumentation': 2.0.1
       '@envelop/types': 6.0.2
@@ -2202,9 +2202,9 @@ snapshots:
       '@whatwg-node/promise-helpers': 2.0.2
       tslib: 2.9.1
 
-  '@envelop/testing@11.0.1(@envelop/core@6.0.1)(@envelop/types@6.0.2)(graphql@17.1.0)':
+  '@envelop/testing@11.0.1(@envelop/core@6.0.2)(@envelop/types@6.0.2)(graphql@17.1.0)':
     dependencies:
-      '@envelop/core': 6.0.1
+      '@envelop/core': 6.0.2
       '@envelop/types': 6.0.2
       '@graphql-tools/utils': 13.2.3(graphql@17.1.0)
       '@whatwg-node/promise-helpers': 2.0.2
