@@ -51,7 +51,7 @@
     "@envelop/core": "6.0.2",
     "@envelop/testing": "11.0.2",
     "@graphql-tools/schema": "11.0.10",
-    "@rslib/core": "1.1.1",
+    "@rslib/core": "1.1.2",
     "@types/node": "26.6.11",
     "oxlint": "1.97.0",
     "typescript": "7.0.2",
